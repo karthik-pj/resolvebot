@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.27
+openai>=1.30
+python-dateutil>=2.8
+python-dotenv>=1.0
+# for the tests only
+pytest>=7
+httpx>=0.27
